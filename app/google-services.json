@@ -1,0 +1,56 @@
+{
+  "project_info": {
+    "project_number": "378160583245",
+    "firebase_url": "https://ninjagame-600f3-default-rtdb.firebaseio.com",
+    "project_id": "ninjagame-600f3",
+    "storage_bucket": "ninjagame-600f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378160583245:android:c5457cbeeefe6bb92f0204",
+        "android_client_info": {
+          "package_name": "student.projects.ninjagame"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "378160583245-7mrpfr61oecsomkj7nlthqksv1hfn979.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "student.projects.ninjagame",
+            "certificate_hash": "c01f19947e5262d29b030d62634cc2156284b48e"
+          }
+        },
+        {
+          "client_id": "378160583245-ejan2udb82869aq4c8q961lrcbunahn5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "student.projects.ninjagame",
+            "certificate_hash": "2d9e231809d1504349796a0b6407dca1d41df12d"
+          }
+        },
+        {
+          "client_id": "378160583245-absbr2e8v3mjpo5g4t2jp7mr2at0hr62.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9844tOVRNEygvzK4Ydr9rKSrocd7TGss"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "378160583245-absbr2e8v3mjpo5g4t2jp7mr2at0hr62.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

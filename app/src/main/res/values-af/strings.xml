@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ninja Speletjie</string>
+
+    <string name="settings_title">Speletjie Instellings</string>
+    <string name="background_music">Agtergrond Musiek</string>
+    <string name="save_settings">Stoor Instellings</string>
+    <string name="back">Terug</string>
+    <string name="language">Taal</string>
+
+    <string name="play_game">Speel Speletjie</string>
+    <string name="settings">Instellings</string>
+    <string name="logout">Teken Uit</string>
+
+    <string name="google_signin">Teken in met Google</string>
+    <string name="fingerprint_prompt">Skandeer Vingerafdruk</string>
+    <string name="press_button">Druk knoppie om te begin</string>
+
+    <string name="leaderboard">Ranglys</string>
+
+    <string name="game_over">Speletjie Verby</string>
+    <string name="score_label">Jou telling: %1$d</string>
+    <string name="play_again">Speel Weer</string>
+    <string name="return_menu">Terug na Spyskaart</string>
+</resources>
+

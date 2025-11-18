@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Umdlalo weNinja</string>
+
+    <string name="settings_title">Izilungiselelo Zomdlalo</string>
+    <string name="background_music">Umsindo Wangemuva</string>
+    <string name="save_settings">Londoloza Izilungiselelo</string>
+    <string name="back">Buyela Emuva</string>
+    <string name="language">Ulimi</string>
+
+    <string name="play_game">Qala Umdlalo</string>
+    <string name="settings">Izilungiselelo</string>
+    <string name="logout">Phuma</string>
+
+    <string name="google_signin">Ngena nge-Google</string>
+    <string name="fingerprint_prompt">Skena Uzwane</string>
+    <string name="press_button">Cindezela inkinobho ukuqala</string>
+
+    <string name="leaderboard">Uhlu Lwabaphambili</string>
+
+    <string name="game_over">Umdlalo Uphelile</string>
+    <string name="score_label">Amaphuzu akho: %1$d</string>
+    <string name="play_again">Dlala Futhi</string>
+    <string name="return_menu">Buyela Kumenyu</string>
+</resources>
